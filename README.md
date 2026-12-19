@@ -1,30 +1,32 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:05070D,50:111827,100:0891B2&text=LZJ&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%20DEVELOPER%20%2F%20EXPLORER&descSize=14&descAlignY=60" alt="LZJ — Software Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,50:312E81,100:06B6D4&text=LZJ&fontSize=100&fontColor=FFFFFF&stroke=22D3EE&strokeWidth=1&desc=ENGINEERING%20THE%20UNKNOWN&descSize=17&descAlignY=76" alt="LZJ — Engineering the unknown" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+digital+experiences.;Exploring+systems+beneath+the+surface.;Developing+with+security+in+mind.;The+universe+is+still+an+open+question.)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Software+Engineer+%2F+Full-Stack+Developer;From+source+code+to+secure+systems.;Building+across+web%2C+mobile+and+games.;Exploring+the+universe%2C+one+idea+at+a+time." alt="Software Engineer / Full-Stack Developer" />
 
-`01 / BUILD` &nbsp; `02 / BREAK & LEARN` &nbsp; `03 / EXPLORE`
+![Build](https://img.shields.io/badge/01-BUILD-22D3EE?style=for-the-badge&labelColor=0F172A) ![Secure](https://img.shields.io/badge/02-SECURE-A78BFA?style=for-the-badge&labelColor=0F172A) ![Explore](https://img.shields.io/badge/03-EXPLORE-38BDF8?style=for-the-badge&labelColor=0F172A)
 
-[![Astrovia](https://img.shields.io/badge/ASTROVIA-EXPLORE_THE_UNIVERSE-0891B2?style=for-the-badge&logo=rocket&logoColor=white)](https://www.astrovia.world)
+*The universe is vast. So is the potential of a single line of code.*
 
 </div>
 
-## 01 — The developer
+---
 
-```typescript
-const developer = {
-  name: "LZJ",
-  role: "Software Engineer",
-  domains: ["Web", "Mobile", "Game Development", "Cybersecurity"],
-  interests: ["Software Architecture", "Astronomy", "Physics"],
-  philosophy: "Understand the system. Build it better. Keep it secure."
-};
+## ◈ 01 / Identity
+
+```text
+╭─ LZJ :: DEVELOPER PROFILE ─────────────────────╮
+│ ROLE      Software Engineer                    │
+│ BUILD     Web · Mobile · Interactive Systems   │
+│ RESEARCH  Cybersecurity · Software Architecture│
+│ CURIOSITY Astronomy · Physics                  │
+│ MISSION   Build better. Understand deeper.     │
+╰────────────────────────────────────────────────╯
 ```
 
-I build applications across web, mobile and game platforms, while exploring how software systems work, scale and remain secure.
+I develop digital experiences across platforms, with an interest in the architecture beneath them and the security that protects them.
 
-## 02 — Technical arsenal
+## ◈ 02 / Technology matrix
 
 <div align="center">
 
@@ -39,17 +41,22 @@ I build applications across web, mobile and game platforms, while exploring how 
 
 </div>
 
-## 03 — Mission in progress
+---
+
+## ◈ 03 / Flagship mission
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:020617,100:164E63&text=ASTROVIA&fontColor=FFFFFF&fontSize=45&desc=A%20social%20universe%20for%20curious%20minds&descAlignY=78&descSize=13" alt="Astrovia" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=150&color=0:020617,50:172554,100:312E81&text=ASTROVIA&fontColor=FFFFFF&fontSize=48&desc=THE%20UNIVERSE%20IS%20BETTER%20EXPLORED%20TOGETHER&descSize=12&descAlignY=80" alt="Astrovia" />
 
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-22D3EE?style=flat-square&labelColor=0F172A)
+[![Visit Astrovia](https://img.shields.io/badge/EXPLORE-ASTROVIA.WORLD-22D3EE?style=for-the-badge&labelColor=020617)](https://www.astrovia.world)
+![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-A78BFA?style=for-the-badge&labelColor=020617)
 
 </div>
 
-**Astrovia** is a social platform for astronomy enthusiasts to share astrophotography, exchange scientific knowledge and connect through a shared curiosity about the universe.
+A social platform for astronomy enthusiasts to share astrophotography, exchange knowledge and connect with curious minds.
+
+**Architecture / Independent backends, shared data**
 
 ```mermaid
 flowchart TD
@@ -68,33 +75,34 @@ Separate web and mobile backends isolate workloads while maintaining shared data
 
 [**Visit Astrovia →**](https://www.astrovia.world)
 
-## 04 — Security mindset
+---
 
-```text
+## ◈ 04 / Security research lab
+
+```sh
 $ whoami
-> Developer with a security mindset
+  software engineer with a security mindset
 
-$ research --focus
-> Web application security
-> Ethical hacking & authorized testing
-> HTTP / HTTPS / TLS
-> OWASP & vulnerability research
-> Responsible disclosure
+$ research --domains
+  [01] Web application security & OWASP
+  [02] HTTP, HTTPS, TLS & network fundamentals
+  [03] Authorized vulnerability research
+  [04] Responsible disclosure & secure design
 
-$ status
-> Always learning...
+$ mission
+  Understand weaknesses. Build stronger systems.
 ```
 
-## 05 — Current focus
+## ◈ 05 / Engineering horizons
 
-- Designing scalable full-stack applications and REST APIs.
-- Developing mobile experiences with Flutter and Dart.
-- Exploring game mechanics and interactive systems in Unity.
-- Studying web vulnerabilities and secure software architecture.
-- Exploring astronomy and the physics of the universe.
+| BUILD | INVESTIGATE | EXPLORE |
+| :--- | :--- | :--- |
+| Full-stack applications | Web security | Astronomy |
+| REST APIs & cloud services | Vulnerability research | Physics |
+| Flutter mobile experiences | Secure architecture | Game mechanics |
 
 <!-- OPTIONAL GITHUB METRICS: replace YOUR_GITHUB_USERNAME and remove comment markers.
-## 06 — GitHub telemetry
+## ◈ 06 / GitHub telemetry
 <div align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE" alt="GitHub stats" />
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Top languages" />
@@ -103,12 +111,8 @@ $ status
 
 <div align="center">
 
----
-
 **BUILD WITH PURPOSE. EXPLORE WITHOUT LIMITS.**
 
-<sub>Software is my craft. Curiosity is my compass.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:05070D,50:111827,100:0891B2" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:020617,50:312E81,100:06B6D4" alt="" />
 
 </div>
