@@ -1,118 +1,45 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,50:312E81,100:06B6D4&text=LZJ&fontSize=100&fontColor=FFFFFF&stroke=22D3EE&strokeWidth=1&desc=ENGINEERING%20THE%20UNKNOWN&descSize=17&descAlignY=76" alt="LZJ — Engineering the unknown" />
+<img src="./assets/orbit.svg" width="100%" alt="LZJ — Beyond the ordinary" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Software+Engineer+%2F+Full-Stack+Developer;From+source+code+to+secure+systems.;Building+across+web%2C+mobile+and+games.;Exploring+the+universe%2C+one+idea+at+a+time." alt="Software Engineer / Full-Stack Developer" />
+[![Portfolio](https://img.shields.io/badge/ASTROVIA-EXPLORE-101827?style=for-the-badge&logo=rocket&logoColor=67e8f9)](https://www.astrovia.world)
+[![GitHub](https://img.shields.io/badge/GITHUB-KHALIED75-101827?style=for-the-badge&logo=github)](https://github.com/khalied75)
 
-![Build](https://img.shields.io/badge/01-BUILD-22D3EE?style=for-the-badge&labelColor=0F172A) ![Secure](https://img.shields.io/badge/02-SECURE-A78BFA?style=for-the-badge&labelColor=0F172A) ![Explore](https://img.shields.io/badge/03-EXPLORE-38BDF8?style=for-the-badge&labelColor=0F172A)
-
-*The universe is vast. So is the potential of a single line of code.*
-
-</div>
-
----
-
-## ◈ 01 / Identity
-
-```text
-╭─ LZJ :: DEVELOPER PROFILE ─────────────────────╮
-│ ROLE      Software Engineer                    │
-│ BUILD     Web · Mobile · Interactive Systems   │
-│ RESEARCH  Cybersecurity · Software Architecture│
-│ CURIOSITY Astronomy · Physics                  │
-│ MISSION   Build better. Understand deeper.     │
-╰────────────────────────────────────────────────╯
-```
-
-I develop digital experiences across platforms, with an interest in the architecture beneath them and the security that protects them.
-
-## ◈ 02 / Technology matrix
-
-<div align="center">
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css" alt="React, JavaScript, HTML, CSS" /> |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,firebase" alt="Node.js, Firebase" /> <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=databricks&logoColor=22D3EE" alt="SQL" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" /> |
-| **Game Development** | <img src="https://skillicons.dev/icons?i=unity,cs" alt="Unity, C#" /> |
-| **Cloud & Deployment** | <img src="https://skillicons.dev/icons?i=firebase,vercel" alt="Firebase, Vercel" /> <img src="https://img.shields.io/badge/Render-111827?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" /> <img src="https://img.shields.io/badge/Aiven-111827?style=for-the-badge&logo=aiven&logoColor=FF355E" alt="Aiven" /> |
-| **Security & Tools** | <img src="https://skillicons.dev/icons?i=kali,git,github,postman" alt="Kali Linux, Git, GitHub, Postman" /> <img src="https://img.shields.io/badge/Burp_Suite-111827?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" /> |
+**Software engineering at the intersection of technology, security and curiosity.**
 
 </div>
 
----
+## / 01 — Flight systems
 
-## ◈ 03 / Flagship mission
+<table>
+<tr><td width="50%" valign="top"><h3>Web & API engineering</h3><img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css" alt="React, Node.js, JavaScript, HTML, CSS"/><p>Full-stack applications and backend services.</p></td><td width="50%" valign="top"><h3>Cloud & data</h3><img src="https://skillicons.dev/icons?i=firebase,vercel" alt="Firebase, Vercel"/><br/><img src="https://img.shields.io/badge/SQL-172554?style=flat-square"/> <img src="https://img.shields.io/badge/Render-172554?style=flat-square&logo=render"/> <img src="https://img.shields.io/badge/Aiven-172554?style=flat-square&logo=aiven"/><p>Databases, hosting and deployment.</p></td></tr>
+<tr><td valign="top"><h3>Mobile & game development</h3><img src="https://skillicons.dev/icons?i=flutter,dart,unity,cs" alt="Flutter, Dart, Unity, C sharp"/><p>Cross-platform apps and interactive experiences.</p></td><td valign="top"><h3>Security & developer tools</h3><img src="https://skillicons.dev/icons?i=kali,git,github,postman" alt="Kali Linux, Git, GitHub, Postman"/><br/><img src="https://img.shields.io/badge/Burp%20Suite-172554?style=flat-square&logo=burpsuite&logoColor=FF6633"/><p>Authorized security testing and vulnerability research.</p></td></tr>
+</table>
 
-<div align="center">
+## / 02 — Mission: Astrovia
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=150&color=0:020617,50:172554,100:312E81&text=ASTROVIA&fontColor=FFFFFF&fontSize=48&desc=THE%20UNIVERSE%20IS%20BETTER%20EXPLORED%20TOGETHER&descSize=12&descAlignY=80" alt="Astrovia" />
+<a href="https://www.astrovia.world"><img src="./assets/astrovia.svg" width="100%" alt="Astrovia — a social universe"/></a>
 
-[![Visit Astrovia](https://img.shields.io/badge/EXPLORE-ASTROVIA.WORLD-22D3EE?style=for-the-badge&labelColor=020617)](https://www.astrovia.world)
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-A78BFA?style=for-the-badge&labelColor=020617)
-
-</div>
-
-A social platform for astronomy enthusiasts to share astrophotography, exchange knowledge and connect with curious minds.
-
-**Architecture / Independent backends, shared data**
+A social platform for astronomy enthusiasts to share astrophotography, exchange knowledge and explore the cosmos together. Currently in development.
 
 ```mermaid
-flowchart TD
-    W[Web Application] --> WB[Web Backend]
-    M[Flutter Mobile App] --> MB[Node.js Backend / Render]
-    WB --> DB[(Shared Firebase Database)]
-    MB --> DB
-    style W fill:#0f172a,stroke:#22d3ee,color:#fff
-    style M fill:#0f172a,stroke:#22d3ee,color:#fff
-    style WB fill:#0f172a,stroke:#22d3ee,color:#fff
-    style MB fill:#0f172a,stroke:#22d3ee,color:#fff
-    style DB fill:#164e63,stroke:#22d3ee,color:#fff
+flowchart LR
+ W[Web] --> WB[Web backend]
+ M[Flutter] --> MB[Node.js / Render]
+ WB --> F[(Shared Firebase)]
+ MB --> F
 ```
 
-Separate web and mobile backends isolate workloads while maintaining shared data.
+## / 03 — Security research
 
-[**Visit Astrovia →**](https://www.astrovia.world)
+I explore web application security, HTTP and TLS, OWASP concepts, and responsible disclosure. My goal is to understand how systems fail and use that knowledge to build stronger software.
 
----
-
-## ◈ 04 / Security research lab
-
-```sh
-$ whoami
-  software engineer with a security mindset
-
-$ research --domains
-  [01] Web application security & OWASP
-  [02] HTTP, HTTPS, TLS & network fundamentals
-  [03] Authorized vulnerability research
-  [04] Responsible disclosure & secure design
-
-$ mission
-  Understand weaknesses. Build stronger systems.
-```
-
-## ◈ 05 / Engineering horizons
-
-| BUILD | INVESTIGATE | EXPLORE |
-| :--- | :--- | :--- |
-| Full-stack applications | Web security | Astronomy |
-| REST APIs & cloud services | Vulnerability research | Physics |
-| Flutter mobile experiences | Secure architecture | Game mechanics |
-
-<!-- OPTIONAL GITHUB METRICS: replace YOUR_GITHUB_USERNAME and remove comment markers.
-## ◈ 06 / GitHub telemetry
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE" alt="GitHub stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Top languages" />
-</div>
--->
+## / 04 — Telemetry
 
 <div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=khalied75&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=e2e8f0&icon_color=fbbf24" width="48%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalied75&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=e2e8f0" width="48%" alt="Top languages" />
 
-**BUILD WITH PURPOSE. EXPLORE WITHOUT LIMITS.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:020617,50:312E81,100:06B6D4" alt="" />
+*Build with purpose. Question everything. Keep exploring.*
 
 </div>
