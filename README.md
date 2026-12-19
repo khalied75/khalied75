@@ -34,8 +34,8 @@ I build applications across web, mobile and game platforms, while exploring how 
 | **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,firebase" alt="Node.js, Firebase" /> <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=databricks&logoColor=22D3EE" alt="SQL" /> |
 | **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" /> |
 | **Game Development** | <img src="https://skillicons.dev/icons?i=unity,cs" alt="Unity, C#" /> |
-| **Cloud & Deployment** | <img src="https://skillicons.dev/icons?i=firebase,vercel" alt="Firebase, Vercel" /> <img src="https://img.shields.io/badge/Render-111827?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" /> |
-| **Security & Tools** | <img src="https://skillicons.dev/icons?i=kali,linux,git,github,postman" alt="Kali, Linux, Git, GitHub, Postman" /> <img src="https://img.shields.io/badge/Burp_Suite-111827?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" /> |
+| **Cloud & Deployment** | <img src="https://skillicons.dev/icons?i=firebase,vercel" alt="Firebase, Vercel" /> <img src="https://img.shields.io/badge/Render-111827?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" /> <img src="https://img.shields.io/badge/Aiven-111827?style=for-the-badge&logo=aiven&logoColor=FF355E" alt="Aiven" /> |
+| **Security & Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman" /> <img src="https://img.shields.io/badge/Burp_Suite-111827?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" /> |
 
 </div>
 
